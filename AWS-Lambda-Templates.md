@@ -11,7 +11,7 @@ Creating a test intent on the Lambda Function in JSON
       "confirmationStatus": "None",
       "name":"TestGetString",
       "slots": {
-          "Dessert": "Creme Brulee",
+          "Dessert": "Creme Brulee"
       }
   }
   }
