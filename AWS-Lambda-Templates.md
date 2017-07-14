@@ -14,4 +14,4 @@ Creating a test intent on the Lambda Function in JSON
       }
   }
   }
-}```
+}
